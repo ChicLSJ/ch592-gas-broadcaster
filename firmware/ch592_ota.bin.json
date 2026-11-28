@@ -1,6 +1,6 @@
 {
-  "version": "1.5.6",
-  "size": 159516,
+  "version": "1.5.7",
+  "size": 159504,
   "base": "0x01000",
-  "crc32": "0xFF0B59E2"
+  "crc32": "0x6B9E5BDD"
 }

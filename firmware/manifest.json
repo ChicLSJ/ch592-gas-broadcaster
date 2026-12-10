@@ -1,10 +1,10 @@
 {
-  "version": "1.5.8",
+  "version": "1.5.7",
   "file": "ch592_ota.bin",
   "size": 159504,
-  "crc32": "0x069D734A",
-  "sha256": "adbd4d5632f9eca194542e3ec2c4a4e5feedc720bc7f08a2381b056c48369658",
-  "built": "2026-12-09T05:19:18+00:00",
-  "notes": "1.5.8：仅将脉冲阈值默认值从 500 改为 100，其他不变。双构建/镜像校验通过；实体 OTA 待验证。仅发布 OTA 固件与校验元数据。",
-  "notes_en": "1.5.8 changes only the default pulse threshold from 500 to 100; nothing else. Matching builds and image checks pass; physical OTA is not yet validated. Publish OTA firmware and verification metadata only."
+  "crc32": "0x6B9E5BDD",
+  "sha256": "d0bec1891d526530f3f8134711496901d24a61bacb59e813b8d900254bc372a6",
+  "built": "2026-11-28T16:45:16+00:00",
+  "notes": "1.5.7：修复光感环境光跳变会屏蔽8次采样（约2.4秒）、反复触发导致漏计的问题。计数改用开灯ADC减关灯ADC的差分值；每次计数后须回落到基线附近才允许下一次计数，避免反光平台抖动重复累计。保留可配置脉冲阈值，默认500；HA光感值仍为原始开灯ADC。主机回归覆盖1050→2509、1500→2700、缓升、平台抖动、环境光阶跃和100次连续脉冲；固件兼容、存储、OTA故障及镜像检查通过，独立重编字节一致。尚未完成客户现场波形及实体OTA验证。仅发布OTA固件与校验元数据。",
+  "notes_en": "1.5.7 fixes lost pulses caused by the ambient-change guard suppressing eight samples (about 2.4 seconds), with repeated changes extending suppression. Count using emitter-on minus emitter-off ADC and require a return near the baseline before the next count. Preserve the configurable threshold (default 500) and raw emitter-on ADC in HA. Host regressions cover customer/local levels, slow edges, plateau noise, ambient steps and 100 consecutive pulses; compatibility, persistence, OTA fault and image checks pass. An independent rebuild matches byte for byte. Customer field waveforms and physical OTA have not been validated. Publish OTA firmware and verification metadata only."
 }

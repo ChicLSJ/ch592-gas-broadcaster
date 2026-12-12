@@ -1,10 +1,10 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "file": "ch592_ota.bin",
-  "size": 159516,
-  "crc32": "0xFF007ECF",
-  "sha256": "26c299f868483e908daf825fcca9f515046aeb23b22819c323f9ce092986c076",
-  "built": "2026-12-10T15:55:58+00:00",
-  "notes": "1.6.1：继续使用稳定的 raw + 环境光保护算法，默认阈值 500；修复 1.6.0/1.5.8/1.5.9t 乱计。正常使用建议不更新、忽略此版本；仅乱计设备按需升级。刷前备份燃气值。",
-  "notes_en": "1.6.1: keeps the stable raw + ambient-guard algorithm with default threshold 500; fixes the miscounts seen in 1.6.0/1.5.8/1.5.9t. Normal users should skip/ignore this update; only devices with miscounts need it. Back up the gas value before flashing."
+  "size": 159600,
+  "crc32": "0x41DC0910",
+  "sha256": "a7ae79dc049b7d356782c166d13a4426237f88f4e4f894aa7d8ae95f29e99355",
+  "built": "2026-12-12T14:54:23+08:00",
+  "notes": "1.6.2：延续 1.5.3 raw + 环境光保护，默认阈值 500；每次计量增加 0.010m³ 后追加保存到 DataFlash，写入失败约每 15 秒重试。仅建议存在计量值掉电回退问题的设备升级；升级前备份燃气值。自动保存与掉电行为尚未完成实机验证。",
+  "notes_en": "1.6.2: retains the 1.5.3 raw + ambient-guard algorithm with a default threshold of 500; appends each 0.010 m³ meter increment to DataFlash and retries failed saves about every 15 seconds. Recommended only for devices affected by gas-value rollback after power loss; back up the gas value before updating. Automatic saving and power-loss behavior have not yet been verified on hardware."
 }

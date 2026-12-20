@@ -1,10 +1,10 @@
 {
-  "version": "1.6.2",
+  "version": "1.6.4",
+  "size": 162256,
+  "base": "0x01000",
+  "crc32": "0x1C94A032",
   "file": "ch592_ota.bin",
-  "size": 159600,
-  "crc32": "0x41DC0910",
-  "sha256": "a7ae79dc049b7d356782c166d13a4426237f88f4e4f894aa7d8ae95f29e99355",
-  "built": "2026-12-12T14:54:23+08:00",
-  "notes": "1.6.2：延续 1.5.3 raw + 环境光保护，默认阈值 500；每次计量增加 0.010m³ 后追加保存到 DataFlash，写入失败约每 15 秒重试。仅建议存在计量值掉电回退问题的设备升级；升级前备份燃气值。自动保存与掉电行为尚未完成实机验证。",
-  "notes_en": "1.6.2: retains the 1.5.3 raw + ambient-guard algorithm with a default threshold of 500; appends each 0.010 m³ meter increment to DataFlash and retries failed saves about every 15 seconds. Recommended only for devices affected by gas-value rollback after power loss; back up the gas value before updating. Automatic saving and power-loss behavior have not yet been verified on hardware."
+  "sha256": "cbe5da38f53db30b20d33f69ad410abf1f7d50a01eb9353b8b9fdec65c88f577",
+  "built": "2026-12-18T19:53:17+08:00",
+  "notes": "1.6.4 自适应校准及普通模式阈值写入测试版，配合 HA 0.6.32。燃气计数正常的设备无需更新，仅在需要校准功能时并于无用气独立台架验证后使用。"
 }
